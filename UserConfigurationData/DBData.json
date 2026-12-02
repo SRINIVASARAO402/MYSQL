@@ -1,0 +1,9 @@
+{
+ 
+"DB" : "WiproEmployees",
+"h":"localhost",
+"p":5432,
+"un":"postgres",
+"pwd":"admin"
+
+}
